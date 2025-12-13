@@ -3,7 +3,7 @@
     {
       "warning_type": "Redirect",
       "warning_code": 18,
-      "fingerprint": "checksum_do_erro_aqui", 
+      "fingerprint": "33ffee6d04bfd7d623cf12fa23d1b211a6fe023357c5be7de9374541e83788d6",
       "check_name": "Redirect",
       "message": "Possible unprotected redirect",
       "file": "app/controllers/links_controller.rb",
@@ -18,9 +18,11 @@
       },
       "user_input": "Link.find_by!(:code => params[:code]).formatted_url",
       "confidence": "Weak",
-      "note": "Este é um encurtador de links, o redirecionamento externo é intencional."
+      "cwe_id": [
+        601
+      ],
+      "note": ""
     }
   ],
-  "updated": "2025-12-12 22:00:00 -0300",
-  "brakeman_version": "6.0.0"
+  "brakeman_version": "7.1.1"
 }
