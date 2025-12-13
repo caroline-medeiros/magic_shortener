@@ -1,0 +1,26 @@
+{
+  "ignored_warnings": [
+    {
+      "warning_type": "Redirect",
+      "warning_code": 18,
+      "fingerprint": "checksum_do_erro_aqui", 
+      "check_name": "Redirect",
+      "message": "Possible unprotected redirect",
+      "file": "app/controllers/links_controller.rb",
+      "line": 22,
+      "link": "https://brakemanscanner.org/docs/warning_types/redirect/",
+      "code": "redirect_to(Link.find_by!(:code => params[:code]).formatted_url, :allow_other_host => true)",
+      "render_path": null,
+      "location": {
+        "type": "method",
+        "class": "LinksController",
+        "method": "show"
+      },
+      "user_input": "Link.find_by!(:code => params[:code]).formatted_url",
+      "confidence": "Weak",
+      "note": "Este é um encurtador de links, o redirecionamento externo é intencional."
+    }
+  ],
+  "updated": "2025-12-12 22:00:00 -0300",
+  "brakeman_version": "6.0.0"
+}
