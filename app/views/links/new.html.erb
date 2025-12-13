@@ -1,0 +1,19 @@
+<h1>Encurtador Mágico 🪄</h1>
+  <%= form_with model: @link, url: links_path, data: { turbo: false } do |form| %>
+  
+  <div>
+    <%= form.label :original_url, "Cole sua URL longa aqui:" %>
+    <br>
+    <%= form.text_field :original_url, placeholder: "ex: www.google.com" %>
+  </div>
+
+  <br>
+
+  <div>
+    <%= form.submit "Encurtar agora!" %>
+  </div>
+
+<br><br>
+<hr>
+<%= link_to "Ver todos os links encurtados 📊", links_path %>
+<% end %>

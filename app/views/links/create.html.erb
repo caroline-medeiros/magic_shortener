@@ -1,0 +1,12 @@
+<h1>Sucesso! 🚀</h1>
+
+<p>Seu link original:</p>
+<strong><%= @link.original_url %></strong>
+
+<p>Seu link encurtado:</p>
+<div style="background: #e0e0e0; padding: 10px; display: inline-block;">
+  <%= request.base_url %>/<%= @link.code %>
+</div>
+
+<br><br>
+<%= link_to "Encurtar outro", root_path %>
